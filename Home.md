@@ -1,9 +1,22 @@
-Welcome to the DreamCraft wiki!
+* Welcome to the DreamCraft wiki!
 
 DreamCraft progression system:
+
+***
 Tier 0: Vanilla Minecraft, Pam's Harvestcraft
+***
+
 Tier 1: GT Bronze Age, Tinkers' Construct, Chisel, JABBA
+***
+
 Tier 2: GT(LV), Railcraft, Forestry, Extra Utilities, Backpacks
+***
+
 Tier 3: GT(MV), Thaumcraft (+ Addons), Logistic pipies, Genetics, Archimedes's Ships, Large Backpacks
+***
+
 Tier 4: GT(HV), Galacticraft
+***
+
 Tier 5: GT(EV), Gendustry
+***
