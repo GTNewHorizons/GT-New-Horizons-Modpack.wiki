@@ -9,6 +9,7 @@ Forest bosses are typically in the center of biomes.
 The Naga can be found in the Naga Courtyard. Killing it and touching a scale will allow the player to enter the next area.
 
 **_Twilight Lich_**
+
 The Twilight Lich can be found in the Lich Tower. Killing it and getting a scepter will allow the player to enter the swamp, and the dungeons inside of it.
 
 _**Swamp**_
