@@ -21,6 +21,7 @@ The next stage in Twilight Forest progression is the Twilight Swamp. The Twiligh
 The Minoshroom can be found in the Labyrinth, which are found in the Twilight Swamp biome. Natural entrances can be found through caves, or the small hills found in the surface that lead directly to the center. The goal of this dungeon is to kill the Minoshroom boss. Killing it, and possibly eating Meef Stroganoff will allow the player to enter the Fire Swamp.
 
 _**Hydra**_
+
 The Hydra can be found in the Hydra Lair in the middle of a Fire Swamp. Killing it and obtaining Fiery Blood from it will allow the player to enter the Dark Forest.
 
 _**Dark Forest**_
