@@ -4,7 +4,7 @@ The first bosses in the progression are spawned randomly in the forest. There ca
 
 Forest bosses are typically in the center of biomes.
 
-**_Naga_**
+****_Naga_****
 
 The Naga can be found in the Naga Courtyard. Killing it and touching a scale will allow the player to enter the next area.
 
