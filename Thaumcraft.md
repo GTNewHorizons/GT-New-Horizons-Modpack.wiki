@@ -6,4 +6,4 @@ Thaumcraft progression is tied in with the Twilight Forest progression. You need
 
 
 
-Thaumcraft shards are now found in Gregtech Ore veins in Twilight Forest. The ore needs to be proccessed in an Electric Blast Furance in order to get the shards.
+Thaumcraft shards are now found in Gregtech Ore veins only in Twilight Forest. The ore needs to be proccessed in an Autoclave in order to get the shards.
