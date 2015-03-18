@@ -12,7 +12,7 @@ Tier 1: GT Bronze Age, Tinkers' Construct, Chisel, JABBA
 Tier 2: GT(LV), Railcraft, Forestry, Extra Utilities, Backpacks
 ***
 
-Tier 3: GT(MV), Thaumcraft (+ Addons), Logistic pipies, Genetics, Archimedes's Ships, Large Backpacks
+Tier 3: GT(MV), [Thaumcraft](https://github.com/Dream-Master/DreamCraft/wiki/Thaumcraft) (+ Addons), Logistic pipies, Genetics, Archimedes's Ships, Large Backpacks
 ***
 
 Tier 4: GT(HV), Galacticraft
