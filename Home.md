@@ -3,7 +3,7 @@
 DreamCraft progression system:
 
 ***
-Tier 0: Vanilla Minecraft, Pam's Harvestcraft
+Tier 0: [Vanilla Minecraft](https://github.com/Dream-Master/DreamCraft/wiki/Minecraft), Pam's Harvestcraft
 ***
 
 Tier 1: GT Bronze Age, Tinkers' Construct, Chisel, JABBA, [Twilight Forest](https://github.com/Dream-Master/DreamCraft/wiki/Twilight-Forest-progression)
