@@ -1,0 +1,1 @@
+We change a lot of Vanilla recipes. Some recipes like the Enchantment Table and the Brewing Stand have to be researched and make with Thaumcraft Infusion Altar.
