@@ -1,4 +1,4 @@
-****Welcome to the DreamCraft wiki!****
+## ****Welcome to the DreamCraft wiki!****
 
 DreamCraft progression system:
 
