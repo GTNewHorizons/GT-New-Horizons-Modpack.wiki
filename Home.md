@@ -15,7 +15,7 @@ Tier 2: GT(LV), Railcraft, Forestry, Extra Utilities, Backpacks
 Tier 3: GT(MV), [Thaumcraft](https://github.com/Dream-Master/DreamCraft/wiki/Thaumcraft) (+ Addons), Genetics, Archimedes's Ships, Large Backpacks, Advanced Solar Panels
 ***
 
-Tier 4: GT(HV), Galacticraft
+Tier 4: GT(HV), Galacticraft, AFSU
 ***
 
 Tier 5: GT(EV), Gendustry
