@@ -1,8 +1,8 @@
 Thaumcraft progression is tied in with the Twilight Forest progression. You need special items from Twilight forest bosses in order to make your wands.
 
-**Naga** - Naga Scales
+**Naga** - Naga Scales for the first wooden Wand
 
-**Lich ** - Lich Bones
+**Lich** - Lich Bones for the Greatwood Wand
 
 
 
