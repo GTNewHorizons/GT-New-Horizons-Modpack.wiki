@@ -4,7 +4,7 @@ The first bosses in the progression are spawned randomly in the forest. There ca
 
 Forest bosses are typically in the center of biomes.
 
-****_Naga_****
+**_Naga_**
 
 The Naga can be found in the Naga Courtyard. Killing it and touching a scale will allow the player to enter the next area.
 
@@ -12,7 +12,7 @@ The Naga can be found in the Naga Courtyard. Killing it and touching a scale wil
 
 The Twilight Lich can be found in the Lich Tower. Killing it and getting a scepter will allow the player to enter the swamp, and the dungeons inside of it.
 
-_**Swamp**_
+**_Swamp_**
 
 The next stage in Twilight Forest progression is the Twilight Swamp. The Twilight Lich is required to defeat before entering this phase. Entering this stage before the Twilight Lich is defeated will give hunger.
 
@@ -20,11 +20,11 @@ The next stage in Twilight Forest progression is the Twilight Swamp. The Twiligh
 
 The Minoshroom can be found in the Labyrinth, which are found in the Twilight Swamp biome. Natural entrances can be found through caves, or the small hills found in the surface that lead directly to the center. The goal of this dungeon is to kill the Minoshroom boss. Killing it, and possibly eating Meef Stroganoff will allow the player to enter the Fire Swamp.
 
-_**Hydra**_
+**_Hydra_**
 
 The Hydra can be found in the Hydra Lair in the middle of a Fire Swamp. Killing it and obtaining Fiery Blood from it will allow the player to enter the Dark Forest.
 
-_**Dark Forest**_
+**_Dark Forest_**
 
 The third stage in Twilight Forest progression is the Dark Forest biome. Added to its already extreme darkness, players will be cursed with even more darkness via the Blindness potion effect, unless they have defeated the Hydra first. However, if one is wearing a helmet with Aqua Affinity enchantment they can enter it without killing the Hydra or getting Blindness.
 
@@ -42,14 +42,14 @@ The Ur-Ghast can be found in the Dark Tower, which is in the middle of the Dark 
 
 The fourth stage in Twilight Forest progression is in the Snowy Forest and Glacier biomes. If entered before completely previous stages, the player will freeze, and move much slower than in other biomes.
 
-_**Alpha Yeti**_
+**_Alpha Yeti_**
 
 The Alpha Yeti is found in the Yeti Lair, in the center of Snowy Forest biomes. There are four natural entrances. Inside the lair are many yeti packs. Killing the Alpha Yeti and obtaining the Alpha Yeti Fur will unlock the Glacier biome.
 
-_**Snow Queen**_
+**_Snow Queen_**
 
 The Snow Queen is found in the Ice Tower, which is found in Glacier biomes. This is the final stage of the Snowy Forest and Glacier, and when complete, will allow the player to move onto the final stages of progression.
 
-_**Troll**_
+**_Troll_**
 
 The Cave Troll and Giant Miner can be found in the Troll Cave. To complete this achievement, the player must obtain the Lamp of Cinders. This stage will allow for the player to advance to the Thorns stage.
