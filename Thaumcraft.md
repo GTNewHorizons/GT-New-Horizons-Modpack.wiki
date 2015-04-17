@@ -1,8 +1,8 @@
 Thaumcraft progression is tied in with the Twilight Forest progression. You need special items from Twilight forest bosses in order to make your wands.
 
-**Naga** - Naga Scales for the first wooden Wand (you can made it out of Salis Mundus and the Trophy of the Naga.)
+**Naga** - Naga Scales for the first wooden Wand (you can made it in the GT Assembler out of Salis Mundus and the Trophy dropped by the Naga.)
 
-**Lich** - Lich Bones for the Greatwood Wand (you can made it out of Salis Mundus and the Trophy of the Lich.)
+**Lich** - Lich Bones for the Greatwood Wand (you can made it in the GT Assembler out of Salis Mundus and the Trophy dropped by the Lich.)
 
 
 
