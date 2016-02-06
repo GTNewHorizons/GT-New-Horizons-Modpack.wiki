@@ -1,6 +1,6 @@
-## ****Welcome to the DreamCraft wiki!****
+## ****Welcome to the GT New Horizons wiki!****
 
-DreamCraft progression system:
+Gt New Horizons progression system:
 
 ***
 Tier 0: [Vanilla Minecraft](https://github.com/Dream-Master/DreamCraft/wiki/Minecraft), Pam's Harvestcraft
